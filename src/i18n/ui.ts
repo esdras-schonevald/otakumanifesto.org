@@ -83,7 +83,7 @@ export const ui: Record<Locale, UiStrings> = {
     languages: 'Programming languages',
     about: 'About',
     englishOnly: 'This chapter is currently available in English only.',
-    license: 'CC BY-SA 4.0',
+    license: 'GPL-3.0',
     source: 'Source',
   },
   'pt-br': {
@@ -107,7 +107,7 @@ export const ui: Record<Locale, UiStrings> = {
     languages: 'Linguagens de programação',
     about: 'Sobre',
     englishOnly: 'Este capítulo está disponível apenas em inglês no momento.',
-    license: 'CC BY-SA 4.0',
+    license: 'GPL-3.0',
     source: 'Código',
   },
   es: {
@@ -131,7 +131,7 @@ export const ui: Record<Locale, UiStrings> = {
     languages: 'Lenguajes de programación',
     about: 'Acerca de',
     englishOnly: 'Este capítulo está disponible solo en inglés por ahora.',
-    license: 'CC BY-SA 4.0',
+    license: 'GPL-3.0',
     source: 'Código',
   },
   ja: {
@@ -155,7 +155,7 @@ export const ui: Record<Locale, UiStrings> = {
     languages: 'プログラミング言語',
     about: 'このサイトについて',
     englishOnly: 'この章は現在英語のみです。',
-    license: 'CC BY-SA 4.0',
+    license: 'GPL-3.0',
     source: 'ソース',
   },
   zh: {
@@ -179,7 +179,7 @@ export const ui: Record<Locale, UiStrings> = {
     languages: '编程语言',
     about: '关于',
     englishOnly: '本章目前仅有英文版本。',
-    license: 'CC BY-SA 4.0',
+    license: 'GPL-3.0',
     source: '源码',
   },
   fr: {
@@ -203,7 +203,7 @@ export const ui: Record<Locale, UiStrings> = {
     languages: 'Langages de programmation',
     about: 'À propos',
     englishOnly: 'Ce chapitre est pour l’instant disponible uniquement en anglais.',
-    license: 'CC BY-SA 4.0',
+    license: 'GPL-3.0',
     source: 'Source',
   },
   it: {
@@ -227,7 +227,7 @@ export const ui: Record<Locale, UiStrings> = {
     languages: 'Linguaggi di programmazione',
     about: 'Informazioni',
     englishOnly: 'Questo capitolo è per ora disponibile solo in inglese.',
-    license: 'CC BY-SA 4.0',
+    license: 'GPL-3.0',
     source: 'Sorgente',
   },
 };

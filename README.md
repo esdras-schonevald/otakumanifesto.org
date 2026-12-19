@@ -36,3 +36,7 @@ npm run dev      # local
 npm run build    # static build into dist/
 npm run deploy   # build + wrangler deploy
 ```
+
+## License
+
+GPL-3.0. See [LICENSE](LICENSE).
